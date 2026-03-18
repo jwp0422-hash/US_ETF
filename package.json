@@ -1,0 +1,28 @@
+{
+  "name": "us-etf-screener",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pipeline:daily": "python scripts/fetch_us_etf_latest.py",
+    "pipeline:debug": "python scripts/fetch_us_etf_latest.py --debug"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "22.7.4",
+    "@types/react": "18.3.5",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.6.2",
+    "vitest": "2.1.1"
+  }
+}
